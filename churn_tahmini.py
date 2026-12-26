@@ -255,7 +255,7 @@ def main():
     print("\nValidation sonuçları (F1'e göre sıralı):")
     print(sonuclar.round(3).to_string())
 
-    # Sınıflar tam dengeli olmadığı için seçim ölçütü accuracy değil F1'dir.
+    # F1, ayrılan müşteriyi kaçırmayı ve yanlış alarmı birlikte dikkate alır.
     en_iyi = sonuclar.index[0]
     print(f"\nSeçilen model: {en_iyi}")
 
